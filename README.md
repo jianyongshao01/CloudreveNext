@@ -133,7 +133,7 @@ flutter test
 
 本项目基于 **MIT License** 开源。详见 [LICENSE](./LICENSE)。
 
-Copyright (c) 2026 jianyongshao01
+Copyright (c) 2026 brotheryong
 
 ---
 
